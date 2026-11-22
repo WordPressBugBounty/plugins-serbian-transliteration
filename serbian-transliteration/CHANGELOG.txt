@@ -1,3 +1,6 @@
+= 2.5.16 =
+* Fixed XSS vulnerability and improved HTML processing security and stability.
+
 = 2.5.15 =
 * Fixed Astra theme compatibility issues across all transliteration modes.
 
