@@ -4,7 +4,7 @@ Tags: cyrillic, latin, transliteration, latinisation, cyr2lat
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.5.17
+Stable tag: 2.5.18
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -89,6 +89,11 @@ Make your multilingual content readable, searchable, and SEO-friendly - **Transl
 9. Automated test
 
 == Changelog ==
+
+= 2.5.18 =
+* Fixed incorrect Serbian Latin-to-Cyrillic conversion of the "dz" letter combination.
+* Removed non-Serbian character mappings from the Serbian language scheme.
+* Fixed uppercase digraph transliteration in the Montenegrin language scheme.
 
 = 2.5.17 =
 * Security: Fixed a stored cross-site scripting vulnerability (CVE-2026-136937).
@@ -201,6 +206,11 @@ Make your multilingual content readable, searchable, and SEO-friendly - **Transl
 * Fixed gettext problems
 
 == Upgrade Notice ==
+
+= 2.5.18 =
+* Fixed incorrect Serbian Latin-to-Cyrillic conversion of the "dz" letter combination.
+* Removed non-Serbian character mappings from the Serbian language scheme.
+* Fixed uppercase digraph transliteration in the Montenegrin language scheme.
 
 = 2.5.17 =
 * Security: Fixed a stored cross-site scripting vulnerability (CVE-2026-136937).
