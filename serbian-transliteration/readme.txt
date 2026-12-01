@@ -1,10 +1,10 @@
 ﻿=== Transliterator – Multilingual and Multi-script Text Conversion ===
-Contributors: ivijanstefan, creativform, tihi, boka003, mtoptech
+Contributors: ivijanstefan, creativform, tihi, boka003, mtoptech, odisej
 Tags: cyrillic, latin, transliteration, latinisation, cyr2lat
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.5.18
+Stable tag: 2.5.19
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -89,6 +89,11 @@ Make your multilingual content readable, searchable, and SEO-friendly - **Transl
 9. Automated test
 
 == Changelog ==
+
+= 2.5.19 =
+* Improved and completed translations for all 19 supported languages.
+* Added the [rstr_link] shortcode for script-specific URLs and document links.
+* Updated shortcode documentation.
 
 = 2.5.18 =
 * Fixed incorrect Serbian Latin-to-Cyrillic conversion of the "dz" letter combination.
@@ -206,6 +211,11 @@ Make your multilingual content readable, searchable, and SEO-friendly - **Transl
 * Fixed gettext problems
 
 == Upgrade Notice ==
+
+= 2.5.19 =
+* Improved and completed translations for all 19 supported languages.
+* Added the [rstr_link] shortcode for script-specific URLs and document links.
+* Updated shortcode documentation.
 
 = 2.5.18 =
 * Fixed incorrect Serbian Latin-to-Cyrillic conversion of the "dz" letter combination.
